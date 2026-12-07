@@ -4,7 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light" />
-    <meta name="theme-color" content="#f6f4ef" />
+    <meta name="theme-color" content="#f7f9fc" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta
       name="description"
       content="طراحی سایت فروشگاهی با وردپرس و ووکامرس برای فروشگاه‌هایی که در اینستاگرام می‌فروشند. کاتالوگ محصول، سبد خرید، درگاه پرداخت و تحویل با آموزش — سید علی خدامی، اصفهان."
@@ -20,7 +21,8 @@
     />
     <meta property="og:locale" content="fa_IR" />
     <meta property="og:site_name" content="سید علی خدامی" />
-    <meta property="og:image" content="assets/images/og-preview.svg" />
+    <meta property="og:url" content="https://alikhodami.ir/" />
+    <meta property="og:image" content="https://alikhodami.ir/assets/images/og-preview.svg" />
     <meta property="og:image:type" content="image/svg+xml" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -37,13 +39,15 @@
       name="twitter:description"
       content="کاتالوگ، سفارش و پرداخت آنلاین برای فروشنده‌های اینستاگرام؛ تحویل با آموزش."
     />
-    <meta name="twitter:image" content="assets/images/og-preview.svg" />
+    <meta name="twitter:image" content="https://alikhodami.ir/assets/images/og-preview.svg" />
     <title>طراحی سایت فروشگاهی با وردپرس — سید علی خدامی</title>
+    <link rel="canonical" href="https://alikhodami.ir/" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
         "name": "سید علی خدامی — طراحی سایت فروشگاهی",
+        "url": "https://alikhodami.ir/",
         "description": "طراحی سایت فروشگاهی با وردپرس و ووکامرس برای کسب‌وکارهایی که در اینستاگرام می‌فروشند.",
         "areaServed": { "@type": "Country", "name": "Iran" },
         "address": {
@@ -55,8 +59,7 @@
         "sameAs": [
           "https://t.me/alikhodamii",
           "https://github.com/AliKhodamii",
-          "https://www.linkedin.com/in/ali-khodami-4071b8275",
-          "https://venzofurniture.ir"
+          "https://www.linkedin.com/in/ali-khodami-4071b8275"
         ],
         "makesOffer": {
           "@type": "Offer",
@@ -65,6 +68,15 @@
             "name": "طراحی فروشگاه اینترنتی با وردپرس"
           }
         }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "سید علی خدامی",
+        "alternateName": "علی خدامی",
+        "url": "https://alikhodami.ir/"
       }
     </script>
     <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
@@ -90,31 +102,9 @@
           <a class="wordmark" href="#home" aria-label="علی خدامی، صفحهٔ اصلی"
             >علی خدامی<span>.</span></a
           >
-          <button
-            class="menu-toggle"
-            type="button"
-            aria-expanded="false"
-            aria-controls="primary-navigation"
-            aria-label="باز کردن منو"
-          >
-            <svg
-              class="menu-toggle-icon"
-              viewBox="0 0 24 24"
-              width="24"
-              height="24"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <rect class="menu-bar menu-bar--top" x="2" y="5" width="20" height="2" rx="1" />
-              <rect class="menu-bar menu-bar--mid" x="2" y="11" width="20" height="2" rx="1" />
-              <rect class="menu-bar menu-bar--bottom" x="2" y="17" width="20" height="2" rx="1" />
-            </svg>
-          </button>
         </div>
 
-        <!-- Mobile only: always-visible switch between the panels.
-             Lives inside the header so header + strip stick as one unit. -->
-        <nav class="view-switcher" aria-label="جابه‌جایی بین بخش‌ها">
+        <nav class="view-switcher" aria-label="رفتن به بخش‌های صفحه">
           <ul class="view-switcher-track">
             <li><a href="#home">خانه</a></li>
             <li><a href="#projects">نمونه‌کارها</a></li>
@@ -122,44 +112,10 @@
             <li><a href="#process">فرایند کار</a></li>
             <li><a href="#faq">پرسش‌های متداول</a></li>
             <li><a href="#about">دربارهٔ من</a></li>
-            <li><a href="#skills">مهارت‌ها</a></li>
             <li><a href="#contact">شروع پروژه</a></li>
+            <li class="nav-telegram"><a href="https://t.me/alikhodamii" target="_blank" rel="noreferrer"><i class="fa-brands fa-telegram" aria-hidden="true"></i> گفت‌وگو در تلگرام</a></li>
           </ul>
         </nav>
-
-        <nav
-          class="primary-nav"
-          id="primary-navigation"
-          aria-label="ناوبری اصلی"
-        >
-          <a class="nav-home" href="#home">خانه</a>
-          <a href="#projects"><span class="nav-index">۰۱</span>نمونه‌کارها</a>
-          <a href="#shop-services"
-            ><span class="nav-index">۰۲</span>خدمات</a
-          >
-          <a href="#process"><span class="nav-index">۰۳</span>فرایند کار</a>
-          <a href="#faq"><span class="nav-index">۰۴</span>پرسش‌های متداول</a>
-          <a href="#about"><span class="nav-index">۰۵</span>دربارهٔ من</a>
-          <a href="#skills"><span class="nav-index">۰۶</span>مهارت‌ها</a>
-          <a href="#contact"
-            ><span class="nav-index">۰۷</span>شروع پروژه</a
-          >
-          <a
-            class="nav-resume"
-            href="https://t.me/alikhodamii"
-            target="_blank"
-            rel="noreferrer"
-            >گفت‌وگو در تلگرام
-            <i class="fa-brands fa-telegram" aria-hidden="true"></i
-          ></a>
-        </nav>
-
-        <div class="rail-foot">
-          <p class="rail-status">
-            <span class="status-dot" aria-hidden="true"></span> پذیرش پروژهٔ
-            فروشگاه جدید
-          </p>
-        </div>
       </header>
 
       <main id="main" class="content">
@@ -167,22 +123,22 @@
           <div class="home-grid">
             <div class="home-copy">
               <p class="eyebrow">
-                <span class="status-dot" aria-hidden="true"></span> طراح سایت
-                فروشگاهی <span class="eyebrow-sep">/</span> اصفهان، ایران
+                <span class="status-dot" aria-hidden="true"></span> طراحی و توسعهٔ وب
+                <span class="eyebrow-sep">/</span> اصفهان، ایران
               </p>
               <h1 id="hero-title">
-                سایت فروشگاهی<br /><span class="serif-accent"
-                  >با وردپرس و ووکامرس.</span
+                فروشگاه آنلاین<br /><span class="serif-accent"
+                  >برای کسب‌وکار تو.</span
                 >
               </h1>
               <p class="hero-role">
-                کاتالوگ محصول <span aria-hidden="true">·</span> سبد خرید
-                <span aria-hidden="true">·</span> درگاه پرداخت
+                کاتالوگ محصول <span aria-hidden="true">·</span> سفارش آنلاین
+                <span aria-hidden="true">·</span> پرداخت
               </p>
               <p class="hero-intro">
-                فروشگاه مستقل برای کسب‌وکارهایی که محصول را در اینستاگرام معرفی
-                می‌کنند. محصول‌ها، سفارش و پرداخت در یک سایت؛ تحویل همراه با
-                آموزش مدیریت.
+                برای فروشگاه‌های اینستاگرامی که می‌خواهند محصول‌ها و سفارش‌ها را
+                در یک سایت مستقل جمع کنند. وردپرس و ووکامرس انتخاب اول من است؛
+                اگر پروژه راه دیگری بخواهد، متناسب با نیازش می‌سازمش.
               </p>
               <div class="hero-actions">
                 <a
@@ -193,8 +149,8 @@
                   >گفت‌وگو در تلگرام
                   <i class="fa-brands fa-telegram" aria-hidden="true"></i
                 ></a>
-                <a class="button button-outline" href="#projects"
-                  >دیدن نمونه‌کارها
+                <a class="button button-outline" href="#shop-services"
+                  >مقایسهٔ خدمات
                   <i class="fa-solid fa-arrow-left" aria-hidden="true"></i
                 ></a>
               </div>
@@ -211,9 +167,22 @@
                 fetchpriority="high"
               />
               <figcaption>
-                وردپرس <span aria-hidden="true">·</span> ووکامرس
-                <span aria-hidden="true">·</span> طراحی واکنش‌گرا
+                سید علی خدامی <span aria-hidden="true">·</span> طراح و توسعه‌دهندهٔ وب
               </figcaption>
+              <div class="store-flow" aria-label="مسیر خرید در فروشگاه اینترنتی">
+                <div class="flow-heading">
+                  <span>نقشهٔ مسیر خرید</span>
+                  <span class="flow-live"><i aria-hidden="true"></i> READY</span>
+                </div>
+                <div class="flow-nodes" dir="ltr">
+                  <div class="flow-node"><i class="fa-solid fa-box-open" aria-hidden="true"></i><span>Catalog</span></div>
+                  <span class="flow-arrow" aria-hidden="true">→</span>
+                  <div class="flow-node"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span>Cart</span></div>
+                  <span class="flow-arrow" aria-hidden="true">→</span>
+                  <div class="flow-node flow-node--active"><i class="fa-solid fa-credit-card" aria-hidden="true"></i><span>Payment</span></div>
+                </div>
+                <div class="flow-stack" dir="ltr">WORDPRESS <span>/</span> WOOCOMMERCE <span>/</span> CUSTOM CODE</div>
+              </div>
             </figure>
           </div>
           <div class="home-footnote">
@@ -223,140 +192,6 @@
               <li>هیچ هزینهٔ پنهانی در کار نیست</li>
             </ul>
           </div>
-        </section>
-
-        <section class="view" id="about" aria-labelledby="about-title">
-          <div class="section-head">
-            <p class="eyebrow">
-              <span class="eyebrow-num">۰۵</span>دربارهٔ من
-            </p>
-            <h2 id="about-title">دربارهٔ من</h2>
-            <p class="section-lead">
-              سید علی خدامی، ساکن اصفهان. کارم طراحی و راه‌اندازی فروشگاه
-              اینترنتی است.
-            </p>
-          </div>
-          <div class="about-grid">
-            <div class="about-copy">
-              <p class="lead">
-                فروشگاه اینترنتی با وردپرس و ووکامرس طراحی و راه‌اندازی می‌کنم.
-              </p>
-              <ul class="about-points">
-                <li>
-                  فروشگاه‌های واقعی برای کسب‌وکارهای کوچک: از کاتالوگ محصول تا
-                  مسیر سفارش
-                </li>
-                <li>
-                  پیش از طراحی، کار فروش کسب‌وکار را بررسی می‌کنم و روشی را پیشنهاد
-                  می‌دهم که به آن کار بخورد
-                </li>
-                <li>
-                  یک ماه بعد از تحویل هم همراهت هستم و بعد از آن می‌توانیم دربارهٔ
-                  پشتیبانی ماهانه صحبت کنیم
-                </li>
-                <li>
-                  کد همین سایت را خودم نوشته‌ام و در گیت‌هاب قابل‌دیدن است
-                </li>
-              </ul>
-            </div>
-            <dl class="about-facts">
-              <div class="fact-item">
-                <dt class="fact-label">تخصص اصلی</dt>
-                <dd class="fact-value">فروشگاه وردپرس و ووکامرس</dd>
-              </div>
-              <div class="fact-item">
-                <dt class="fact-label">تحصیلات</dt>
-                <dd class="fact-value">مهندسی کنترل، دانشگاه صنعتی اصفهان</dd>
-              </div>
-              <div class="fact-item">
-                <dt class="fact-label">محل فعالیت</dt>
-                <dd class="fact-value">اصفهان، دورکاری در سراسر ایران</dd>
-              </div>
-            </dl>
-          </div>
-        </section>
-
-        <section class="view" id="skills" aria-labelledby="skills-title">
-          <div class="section-head">
-            <p class="eyebrow"><span class="eyebrow-num">۰۶</span>مهارت‌ها</p>
-            <h2 id="skills-title">مهارت‌ها</h2>
-            <p class="section-lead">
-              تمرکز اصلی فروشگاه وردپرس است. بقیهٔ ابزارها وقتی به کار می‌آیند که
-              پروژه از قالب آماده فراتر برود.
-            </p>
-          </div>
-          <ul class="skill-list">
-            <li class="skill-row">
-              <span class="skill-index" aria-hidden="true">۰۱</span>
-              <div class="skill-body">
-                <h3>فروشگاه وردپرس و ووکامرس</h3>
-                <p>
-                  راه‌اندازی فروشگاه کامل: دسته‌بندی محصول، صفحهٔ محصول، سبد
-                  خرید، درگاه پرداخت و مدیریت سفارش.
-                </p>
-                <p class="skill-tags" dir="ltr">
-                  WordPress · WooCommerce · Elementor · PHP · MySQL
-                </p>
-              </div>
-            </li>
-            <li class="skill-row">
-              <span class="skill-index" aria-hidden="true">۰۲</span>
-              <div class="skill-body">
-                <h3>توسعهٔ فرانت‌اند</h3>
-                <p>
-                  ساخت رابط وب با تمرکز بر ساختار درست، واکنش‌گرایی و تجربهٔ
-                  کاربر؛ برای وقتی قالب آماده کافی نیست.
-                </p>
-                <p class="skill-tags" dir="ltr">
-                  HTML5 · CSS3 · JavaScript · React (Junior)
-                </p>
-              </div>
-            </li>
-            <li class="skill-row">
-              <span class="skill-index" aria-hidden="true">۰۳</span>
-              <div class="skill-body">
-                <h3>برنامه‌نویسی</h3>
-                <p>
-                  ابزارهای برنامه‌نویسی و ارتباط با سرویس‌ها برای ساخت پروژه‌های
-                  کاربردی.
-                </p>
-                <p class="skill-tags" dir="ltr">C · C++ · REST API · Git</p>
-              </div>
-            </li>
-            <li class="skill-row">
-              <span class="skill-index" aria-hidden="true">۰۴</span>
-              <div class="skill-body">
-                <h3>اتوماسیون صنعتی</h3>
-                <p>
-                  برنامه‌نویسی PLC و طراحی رابط‌های اپراتوری برای فرایندهای
-                  صنعتی.
-                </p>
-                <p class="skill-tags" dir="ltr">
-                  PLC · HMI · Siemens TIA Portal · WinCC
-                </p>
-              </div>
-            </li>
-            <li class="skill-row">
-              <span class="skill-index" aria-hidden="true">۰۵</span>
-              <div class="skill-body">
-                <h3>Embedded Systems و الکترونیک</h3>
-                <p>
-                  نمونه‌سازی راهکارهای متصل با میکروکنترلرها و طراحی بردهای
-                  الکترونیکی.
-                </p>
-                <p class="skill-tags" dir="ltr">
-                  Arduino · ESP8266 · PCB · EasyEDA · IoT
-                </p>
-              </div>
-            </li>
-            <li class="skill-row">
-              <span class="skill-index" aria-hidden="true">۰۶</span>
-              <div class="skill-body">
-                <h3>زبان‌ها</h3>
-                <p>انگلیسی: متوسط رو به بالا</p>
-              </div>
-            </li>
-          </ul>
         </section>
 
         <section class="view" id="projects" aria-labelledby="projects-title">
@@ -710,6 +545,100 @@
           </div>
         </section>
 
+        <section class="view" id="about" aria-labelledby="about-title">
+          <div class="section-head">
+            <p class="eyebrow"><span class="eyebrow-num">۰۵</span>دربارهٔ من</p>
+            <h2 id="about-title">طراحی با نگاه مهندسی</h2>
+            <p class="section-lead">
+              سید علی خدامی، ساکن اصفهان؛ طراح و توسعه‌دهندهٔ وب با پیش‌زمینهٔ مهندسی کنترل.
+            </p>
+          </div>
+          <div class="about-grid">
+            <div class="about-copy">
+              <p class="lead">فروشگاه اینترنتی را از مسیر واقعی خرید شروع می‌کنم، نه از ظاهر قالب.</p>
+              <ul class="about-points">
+                <li>اول مدل فروش، محصول‌ها و نیاز مشتری را می‌فهمم؛ بعد بین کاتالوگ و فروشگاه کامل پیشنهاد می‌دهم.</li>
+                <li>وردپرس و ووکامرس انتخاب اول من است؛ برای نیازهای خاص، توسعهٔ اختصاصی هم ممکن است.</li>
+                <li>پس از تحویل، آموزش مدیریت و یک ماه پشتیبانی رایگان داری.</li>
+                <li>کد همین سایت را خودم نوشته‌ام و در گیت‌هاب قابل‌دیدن است.</li>
+              </ul>
+            </div>
+            <dl class="about-facts">
+              <div class="fact-item">
+                <dt class="fact-label">تمرکز کاری</dt>
+                <dd class="fact-value">طراحی و توسعهٔ فروشگاه اینترنتی</dd>
+              </div>
+              <div class="fact-item">
+                <dt class="fact-label">تحصیلات</dt>
+                <dd class="fact-value">مهندسی کنترل، دانشگاه صنعتی اصفهان</dd>
+              </div>
+              <div class="fact-item">
+                <dt class="fact-label">محل همکاری</dt>
+                <dd class="fact-value">اصفهان؛ دورکاری در سراسر ایران</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <section class="view is-hidden" id="skills" aria-labelledby="skills-title" hidden>
+          <div class="section-head">
+            <p class="eyebrow"><span class="eyebrow-num">۰۶</span>مهارت‌ها</p>
+            <h2 id="skills-title">ابزارهایی که با آن‌ها کار می‌کنم</h2>
+            <p class="section-lead">
+              تمرکز اصلی روی فروشگاه وردپرس است؛ دانش فنی گسترده‌تر کمک می‌کند وقتی قالب آماده کافی نیست، راه مناسب‌تری انتخاب شود.
+            </p>
+          </div>
+          <ul class="skill-list">
+            <li class="skill-row">
+              <span class="skill-index" aria-hidden="true">۰۱</span>
+              <div class="skill-body">
+                <h3>فروشگاه وردپرس و ووکامرس</h3>
+                <p>دسته‌بندی، صفحهٔ محصول، سبد خرید، درگاه پرداخت و مدیریت سفارش.</p>
+                <p class="skill-tags" dir="ltr">WordPress · WooCommerce · Elementor · PHP · MySQL</p>
+              </div>
+            </li>
+            <li class="skill-row">
+              <span class="skill-index" aria-hidden="true">۰۲</span>
+              <div class="skill-body">
+                <h3>توسعهٔ وب</h3>
+                <p>ساخت رابط واکنش‌گرا با توجه به ساختار، دسترس‌پذیری و تجربهٔ کاربر.</p>
+                <p class="skill-tags" dir="ltr">HTML5 · CSS3 · JavaScript · React (Junior)</p>
+              </div>
+            </li>
+            <li class="skill-row">
+              <span class="skill-index" aria-hidden="true">۰۳</span>
+              <div class="skill-body">
+                <h3>برنامه‌نویسی و یکپارچه‌سازی</h3>
+                <p>ابزارهای نرم‌افزاری و ارتباط با سرویس‌ها برای پیاده‌سازی نیازهای پروژه.</p>
+                <p class="skill-tags" dir="ltr">C · C++ · REST API · Git</p>
+              </div>
+            </li>
+            <li class="skill-row">
+              <span class="skill-index" aria-hidden="true">۰۴</span>
+              <div class="skill-body">
+                <h3>مهندسی کنترل و اتوماسیون</h3>
+                <p>برنامه‌نویسی PLC و طراحی رابط‌های اپراتوری برای فرایندهای صنعتی.</p>
+                <p class="skill-tags" dir="ltr">PLC · HMI · Siemens TIA Portal · WinCC</p>
+              </div>
+            </li>
+            <li class="skill-row">
+              <span class="skill-index" aria-hidden="true">۰۵</span>
+              <div class="skill-body">
+                <h3>Embedded Systems و الکترونیک</h3>
+                <p>نمونه‌سازی راهکارهای متصل با میکروکنترلرها و طراحی بردهای الکترونیکی.</p>
+                <p class="skill-tags" dir="ltr">Arduino · ESP8266 · PCB · EasyEDA · IoT</p>
+              </div>
+            </li>
+            <li class="skill-row">
+              <span class="skill-index" aria-hidden="true">۰۶</span>
+              <div class="skill-body">
+                <h3>زبان</h3>
+                <p>انگلیسی: متوسط رو به بالا</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
         <section class="view" id="contact" aria-labelledby="contact-title">
           <div class="section-head">
             <p class="eyebrow">
@@ -773,18 +702,6 @@
                 </div>
               </dl>
             </div>
-            <aside class="contact-note" aria-label="چه چیزی در پیام بنویسی">
-              <p class="contact-note-title">در پیام چه بنویسی</p>
-              <ul class="contact-note-list">
-                <li>چه محصولی می‌فروشی و چند محصول داری</li>
-                <li>سفارش‌ها الان چطور ثبت می‌شود</li>
-                <li>چه چیزی برایت مهم‌تر است: کاتالوگ، سفارش آنلاین یا هر دو</li>
-              </ul>
-              <p class="contact-note-foot">
-                <i class="fa-brands fa-telegram" aria-hidden="true"></i>
-                <bdi dir="ltr">t.me/alikhodamii</bdi>
-              </p>
-            </aside>
           </div>
         </section>
       </main>

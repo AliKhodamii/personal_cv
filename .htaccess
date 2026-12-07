@@ -3,13 +3,14 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # دامنهٔ اصلی سایت بدون www و با HTTPS است.
+  RewriteCond %{HTTP_HOST} ^www\.alikhodami\.ir$ [NC]
+  RewriteRule ^ https://alikhodami.ir%{REQUEST_URI} [R=301,L,NE]
+
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
-  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+  RewriteRule ^ https://alikhodami.ir%{REQUEST_URI} [R=301,L,NE]
 </IfModule>
-
-# ---------- صفحات خطا ----------
-ErrorDocument 404 /index.html
 
 # ---------- فایل‌های خصوصی ----------
 Options -Indexes

@@ -40,10 +40,11 @@ git push origin main --tags
 ```
 index.html          صفحهٔ اصلی (همهٔ بخش‌ها در یک فایل)
 css/style.css       استایل‌ها
-js/script.js        سوییچ بخش‌ها و منوی موبایل
+js/script.js        ناوبری لنگری، منوی موبایل و تشخیص بخش فعال
 .htaccess           HTTPS، کش، فشرده‌سازی
 robots.txt          راهنمای خزنده‌ها
 sitemap.xml         نقشهٔ سایت
+llms.txt            معرفی کوتاه سایت برای ابزارهای هوش مصنوعی (استاندارد قطعی نیست)
 assets/images/      تصاویر و پیش‌نمایش پروژه‌ها
 assets/icons/       فاوآیکون
 resume.pdf          رزومهٔ قابل دانلود (نسخهٔ اصلی)
@@ -51,8 +52,8 @@ resume.pdf          رزومهٔ قابل دانلود (نسخهٔ اصلی)
 
 ## پیش از انتشار روی دامنه
 
-1. `robots.txt` و `sitemap.xml` → `https://example.com` را با دامنهٔ واقعی عوض کن.
-2. در `index.html` جلوی تگ `canonical` و متاتگ‌های `og:*`، آدرس دامنه را بگذار.
+1. `robots.txt` و `sitemap.xml` همین حالا برای `https://alikhodami.ir/` تنظیم شده‌اند.
+2. `index.html` هم canonical و متادیتای اشتراک‌گذاری را روی دامنهٔ اصلی تنظیم کرده است.
 3. `og-preview.svg` را به PNG تبدیل کن. تلگرام و واتساپ تصویر SVG را برای
    پیش‌نمایش لینک نشان نمی‌دهند و PNG لازم دارند (۱۲۰۰×۶۳۰).
 
@@ -74,3 +75,14 @@ python -m http.server 8123
 ## انتشار
 
 سایت یک صفحهٔ استاتیک است و روی هر هاستی (یا GitHub Pages) بدون بیلد کار می‌کند.
+
+بعد از آپلود نسخهٔ جدید، این آدرس‌ها را در مرورگر بررسی کن:
+
+- `https://alikhodami.ir/`
+- `https://alikhodami.ir/robots.txt`
+- `https://alikhodami.ir/sitemap.xml`
+- `https://alikhodami.ir/llms.txt`
+
+سپس دامنه را در Google Search Console با روش DNS تأیید کن، نقشهٔ سایت را ثبت کن
+و در URL Inspection برای صفحهٔ اصلی درخواست بررسی بده. این درخواست تضمین
+ایندکس‌شدن یا رتبه نیست و ممکن است چند روز تا چند هفته زمان ببرد.
