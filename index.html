@@ -7,20 +7,29 @@
     <meta name="theme-color" content="#f6f4ef" />
     <meta
       name="description"
-      content="سید علی خدامی، مهندس اتوماسیون در ایریسا با تحصیلات مهندسی کنترل؛ علاقه‌مند به توسعهٔ وب، سامانه‌های نهفته و اینترنت اشیا."
+      content="طراحی سایت فروشگاه اینترنتی با وردپرس و ووکامرس؛ راه‌اندازی فروشگاه، کاتالوگ محصول، ثبت سفارش و آموزش مدیریت محتوا. سید علی خدامی، طراح سایت فروشگاهی از اصفهان."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="سید علی خدامی — مهندس اتوماسیون و توسعه‌دهندهٔ وب"
+      content="علی خدامی — طراح سایت فروشگاه اینترنتی"
     />
     <meta
       property="og:description"
-      content="تجربهٔ اتوماسیون صنعتی در کنار علاقه به توسعهٔ نرم‌افزار، سامانه‌های نهفته و ساخت محصولات کاربردی."
+      content="فروشگاهی که کارتان را راه بیندازد: کاتالوگ محصول، ثبت سفارش، درگاه پرداخت و پشتیبانی بعد از تحویل. نمونه‌کار و بازهٔ قیمت را ببینید."
     />
-    <meta property="og:image" content="assets/images/profile-photo.JPG" />
-    <title>سید علی خدامی — مهندس اتوماسیون و توسعه‌دهندهٔ وب</title>
+    <meta property="og:locale" content="fa_IR" />
+    <meta
+      property="og:image"
+      content="https://alikhodamii.github.io/personal_cv/assets/images/og-cover.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="علی خدامی | طراحی سایت فروشگاهی" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>علی خدامی — طراح سایت فروشگاه اینترنتی</title>
     <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="canonical" href="https://alikhodamii.github.io/personal_cv/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -31,7 +40,39 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
+    <style>
+      /* --- Person + Service structured data (JSON-LD) --- */
+      [data-author] { display: none; }
+    </style>
     <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "#person",
+          "name": "سید علی خدامی",
+          "jobTitle": "طراح سایت فروشگاهی",
+          "address": { "@type": "PostalAddress", "addressLocality": "اصفهان", "addressCountry": "IR" },
+          "email": "mailto:s.alikhodami@gmail.com",
+          "sameAs": [
+            "https://github.com/AliKhodamii",
+            "https://www.linkedin.com/in/ali-khodami-4071b8275",
+            "https://t.me/alikhodamii"
+          ]
+        },
+        {
+          "@type": "Service",
+          "name": "طراحی سایت فروشگاه اینترنتی",
+          "serviceType": "طراحی و راه‌اندازی فروشگاه اینترنتی",
+          "provider": { "@id": "#person" },
+          "areaServed": "IR",
+          "description": "طراحی و راه‌اندازی فروشگاه اینترنتی با وردپرس و ووکامرس، کاتالوگ محصول، ثبت سفارش، درگاه پرداخت و آموزش مدیریت محتوا."
+        }
+      ]
+    }
+    </script>
     <script src="js/script.js" defer></script>
   </head>
   <body>
@@ -70,15 +111,10 @@
         <nav class="view-switcher" aria-label="جابه‌جایی بین بخش‌ها">
           <ul class="view-switcher-track">
             <li><a href="#home">خانه</a></li>
+            <li><a href="#work">نمونه‌کارها</a></li>
+            <li><a href="#pricing">خدمات و قیمت</a></li>
             <li><a href="#about">دربارهٔ من</a></li>
-            <li><a href="#education">تحصیلات</a></li>
-            <li><a href="#skills">مهارت‌ها</a></li>
-            <li><a href="#experience">سوابق شغلی</a></li>
-            <li><a href="#projects">نمونه‌کارها</a></li>
-            <li><a href="#shop-services">خدمات</a></li>
-            <li><a href="#timeline">مسیر من</a></li>
-            <li><a href="#certificates">گواهی‌نامه‌ها</a></li>
-            <li><a href="#contact">ارتباط</a></li>
+            <li><a href="#contact">تماس</a></li>
           </ul>
         </nav>
 
@@ -88,17 +124,18 @@
           aria-label="ناوبری اصلی"
         >
           <a class="nav-home" href="#home">خانه</a>
-          <a href="#about"><span class="nav-index">۰۱</span>دربارهٔ من</a>
-          <a href="#education"><span class="nav-index">۰۲</span>تحصیلات</a>
-          <a href="#skills"><span class="nav-index">۰۳</span>مهارت‌ها</a>
-          <a href="#experience"><span class="nav-index">۰۴</span>سوابق شغلی</a>
-          <a href="#projects"><span class="nav-index">۰۵</span>نمونه‌کارها</a>
-          <a href="#shop-services"><span class="nav-index">۰۶</span>خدمات</a>
-          <a href="#timeline"><span class="nav-index">۰۷</span>مسیر من</a>
-          <a href="#certificates"
-            ><span class="nav-index">۰۸</span>گواهی‌نامه‌ها</a
-          >
-          <a href="#contact"><span class="nav-index">۰۹</span>ارتباط</a>
+          <a href="#work"><span class="nav-index">۰۱</span>نمونه‌کارها</a>
+          <a href="#pricing"><span class="nav-index">۰۲</span>خدمات و قیمت</a>
+          <a href="#about"><span class="nav-index">۰۳</span>دربارهٔ من</a>
+          <a href="#contact"><span class="nav-index">۰۴</span>تماس</a>
+          <a
+            class="nav-whatsapp"
+            href="https://wa.me/989000000000?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%81%D8%B1%D9%88%D8%B4%DA%AF%D8%A7%D9%87%DB%8C%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%D8%AF%D9%85."
+            target="_blank"
+            rel="noreferrer"
+            ><span class="nav-index"><i class="fa-solid fa-phone" aria-hidden="true"></i></span
+            >گفت‌وگو در واتس‌اپ
+          </a>
           <a class="nav-resume" href="resume.pdf" download
             >دریافت رزومه
             <i class="fa-solid fa-arrow-down" aria-hidden="true"></i
@@ -118,56 +155,62 @@
           <div class="home-grid">
             <div class="home-copy">
               <p class="eyebrow">
-                <span class="status-dot" aria-hidden="true"></span> سید علی
-                خدامی <span class="eyebrow-sep">/</span> اصفهان، ایران
+                <span class="status-dot" aria-hidden="true"></span> علی خدامی
+                <span class="eyebrow-sep">/</span> طراح سایت فروشگاه اینترنتی
+                از اصفهان
               </p>
               <h1 id="hero-title">
-                مهندس اتوماسیون صنعتی<br /><span class="serif-accent"
-                  >و توسعه‌دهندهٔ وب.</span
+                فروشگاهی که<br /><span class="serif-accent"
+                  >کارتان را راه بیندازد.</span
                 >
               </h1>
-              <p class="hero-role">
-                اتوماسیون صنعتی <span aria-hidden="true">·</span>طراح سایت
-                فروشگاهی <span aria-hidden="true">·</span>
-                <bdi>اینترنت اشیاء و Embedded Systems</bdi>
-              </p>
               <p class="hero-intro">
-                مهندس اتوماسیون صنعتی در <bdi>IRISA</bdi>؛ علاقه‌مند به
-                برنامه‌نویسی، تحول دیجیتال و ساخت راهکارهایی که در دنیای واقعی
-                به کار می‌آیند.
+                سایت فروشگاه اینترنتی برای کسب‌وکارتان می‌سازم: کاتالوگ
+                محصول، ثبت سفارش، مدیریت سادهٔ محتوا و راهنمایی برای درگاه
+                پرداخت و نماد اعتماد. بدون پیچیدگی، با تحویل روی زمان.
               </p>
+              <ul class="hero-points">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> راه‌اندازی با وردپرس و ووکامرس</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> قابل مدیریت توسط خودتان</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> ۳ ماه پشتیبانی بعد از تحویل</li>
+              </ul>
               <div class="hero-actions">
-                <a class="button button-dark" href="#projects"
-                  >دیدن پروژه‌ها
+                <a class="button button-dark" href="#work"
+                  >دیدن نمونه‌کارها
                   <i class="fa-solid fa-arrow-left" aria-hidden="true"></i
                 ></a>
-                <a class="button button-outline" href="#shop-services"
-                  >طراحی فروشگاه اینترنتی
+                <a
+                  class="button button-outline"
+                  href="https://wa.me/989000000000?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%81%D8%B1%D9%88%D8%B4%DA%AF%D8%A7%D9%87%DB%8C%20%D9%BE%DB%8C%D8%A7%D9%85%20%D8%AF%D8%A7%D8%AF%D9%85."
+                  target="_blank"
+                  rel="noreferrer"
+                  >گفت‌وگو در واتس‌اپ
                   <i class="fa-solid fa-arrow-left" aria-hidden="true"></i
                 ></a>
               </div>
               <div class="hero-meta">
                 <span
-                  >مهندس اتوماسیون صنعتی در
-                  <strong><bdi>IRISA</bdi></strong></span
+                  >بازدهٔ تحویل: <strong>از ۷ تا ۱۲ روز کاری</strong></span
                 >
                 <span class="meta-separator" aria-hidden="true"></span>
-                <span>از سال ۱۴۰۳ تاکنون</span>
+                <span>بازهٔ قیمت: <strong>پرسوجو کنید</strong></span>
               </div>
             </div>
             <figure class="home-portrait">
               <img
                 src="assets/images/profile-photo.JPG"
-                alt="عکس سید علی خدامی"
+                alt="عکس علی خدامی، طراح سایت فروشگاه اینترنتی"
                 fetchpriority="high"
               />
               <figcaption>
-                صنعت <span aria-hidden="true">·</span> سخت‌افزار
-                <span aria-hidden="true">·</span> وب
+                سایت فروشگاهی <span aria-hidden="true">·</span> وردپرس
+                <span aria-hidden="true">·</span> پشتیبانی
               </figcaption>
             </figure>
           </div>
-          <p class="home-footnote">از مسئلهٔ واقعی تا راهکار قابل‌استفاده</p>
+          <p class="home-footnote"
+            >یک کانال فروش که مالکش خودتان است و قطع نمی‌شود.</p
+          >
         </section>
 
         <section class="view" id="about" aria-labelledby="about-title">

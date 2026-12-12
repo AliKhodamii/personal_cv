@@ -169,6 +169,15 @@
   updateScroll();
   window.addEventListener("scroll", updateScroll, { passive: true });
 
+  // WhatsApp quick-contact: opens a chat with the message pre-filled.
+  const whatsapp = document.querySelectorAll('a[href^="https://wa.me/"]');
+  whatsapp.forEach((a) => {
+    a.addEventListener("click", () => {
+      // Pre-fill is handled by the wa.me link; just close any open menu.
+      closeMenu();
+    });
+  });
+
   // Contact form -> mail client
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
