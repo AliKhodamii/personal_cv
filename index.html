@@ -99,36 +99,42 @@
     />
     <style>
       /* --- Person + Service structured data (JSON-LD) --- */
-      [data-author] { display: none; }
+      [data-author] {
+        display: none;
+      }
     </style>
     <link rel="stylesheet" href="css/style.css" />
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": "#person",
-          "name": "سید علی خدامی",
-          "jobTitle": "طراح سایت فروشگاهی",
-          "address": { "@type": "PostalAddress", "addressLocality": "اصفهان", "addressCountry": "IR" },
-          "email": "mailto:s.alikhodami@gmail.com",
-          "sameAs": [
-            "https://github.com/AliKhodamii",
-            "https://www.linkedin.com/in/ali-khodami-4071b8275",
-            "https://t.me/alikhodamii"
-          ]
-        },
-        {
-          "@type": "Service",
-          "name": "طراحی سایت فروشگاه اینترنتی",
-          "serviceType": "طراحی و راه‌اندازی فروشگاه اینترنتی",
-          "provider": { "@id": "#person" },
-          "areaServed": "IR",
-          "description": "طراحی و راه‌اندازی فروشگاه اینترنتی با وردپرس و ووکامرس، کاتالوگ محصول، ثبت سفارش، درگاه پرداخت و آموزش مدیریت محتوا."
-        }
-      ]
-    }
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "#person",
+            "name": "سید علی خدامی",
+            "jobTitle": "طراح سایت فروشگاهی",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "اصفهان",
+              "addressCountry": "IR"
+            },
+            "email": "mailto:s.alikhodami@gmail.com",
+            "sameAs": [
+              "https://github.com/AliKhodamii",
+              "https://www.linkedin.com/in/ali-khodami-4071b8275",
+              "https://t.me/alikhodamii"
+            ]
+          },
+          {
+            "@type": "Service",
+            "name": "طراحی سایت فروشگاه اینترنتی",
+            "serviceType": "طراحی و راه‌اندازی فروشگاه اینترنتی",
+            "provider": { "@id": "#person" },
+            "areaServed": "IR",
+            "description": "طراحی و راه‌اندازی فروشگاه اینترنتی با وردپرس و ووکامرس، کاتالوگ محصول، ثبت سفارش، درگاه پرداخت و آموزش مدیریت محتوا."
+          }
+        ]
+      }
     </script>
     <script src="js/script.js" defer></script>
   </head>
@@ -189,9 +195,18 @@
                 پشتیبانی رایگان.
               </p>
               <ul class="hero-points">
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> راه‌اندازی با وردپرس و ووکامرس</li>
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> قابل مدیریت توسط خودتان</li>
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> ۳ ماه پشتیبانی بعد از تحویل</li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  راه‌اندازی با وردپرس و ووکامرس
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i> قابل
+                  مدیریت توسط خودتان
+                </li>
+                <li>
+                  <i class="fa-solid fa-check" aria-hidden="true"></i> ۳ ماه
+                  پشتیبانی بعد از تحویل
+                </li>
               </ul>
               <div class="hero-actions">
                 <a
@@ -230,10 +245,10 @@
         >
           <div class="section-head">
             <p class="eyebrow"><span class="eyebrow-num">۰۲</span>خدمات</p>
-            <h2 id="shop-services-title">چه کارهایی می‌کنم</h2>
+            <h2 id="shop-services-title">سه بستهٔ همکاری</h2>
             <p class="section-lead">
-              سه راه هست. لازم نیست از اول بدانی کدامش را می‌خواهی؛ توضیح بده چه
-              می‌فروشی، من می‌گویم کدام به کارت می‌آید.
+              از کاتالوگ ساده تا فروشگاه با سفارش سفارشی. اگر مطمئن نیستی کدام
+              مناسب‌تر است، در تلگرام با هم مقایسه می‌کنیم.
             </p>
           </div>
 
@@ -432,28 +447,89 @@
 
         <section class="view" id="projects" aria-labelledby="projects-title">
           <div class="section-head">
-            <p class="eyebrow"><span class="eyebrow-num">۰۴</span>نمونه‌کارها</p>
+            <p class="eyebrow">
+              <span class="eyebrow-num">۰۴</span>نمونه‌کارها
+            </p>
             <h2 id="projects-title">نمونه‌کارها</h2>
-            <p class="section-lead">سایت ونزو یک نمونهٔ زنده است. می‌توانی همان حالا بازش کنی و روی گوشی خودت ببینی.</p>
+            <p class="section-lead">
+              سایت ونزو یک نمونهٔ زنده است. می‌توانی همان حالا بازش کنی و روی
+              گوشی خودت ببینی.
+            </p>
           </div>
           <article class="case-study" aria-labelledby="venzo-title">
             <header class="case-head">
-              <a class="case-cover" href="https://venzofurniture.ir" target="_blank" rel="noreferrer" aria-label="مشاهدهٔ سایت فروشگاهی ونزو در زبانه‌ای جدید">
-                <img src="assets/images/project-venzo-real.jpg" alt="پیش‌نمایش صفحهٔ اصلی سایت فروشگاهی ونزو برای مبلمان" loading="lazy" width="1200" height="800" />
+              <a
+                class="case-cover"
+                href="https://venzofurniture.ir"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="مشاهدهٔ سایت فروشگاهی ونزو در زبانه‌ای جدید"
+              >
+                <img
+                  src="assets/images/project-venzo-real.jpg"
+                  alt="پیش‌نمایش صفحهٔ اصلی سایت فروشگاهی ونزو برای مبلمان"
+                  loading="lazy"
+                  width="1200"
+                  height="800"
+                />
                 <span class="project-number">فروشگاه زنده</span>
               </a>
               <div class="case-intro">
-                <p class="eyebrow">ووکامرس <span class="eyebrow-sep">/</span> فروشگاه مبلمان</p>
+                <p class="eyebrow">
+                  ووکامرس <span class="eyebrow-sep">/</span> فروشگاه مبلمان
+                </p>
                 <h3 id="venzo-title">ونزو — فروشگاه مبلمان</h3>
-                <p>فروشگاه مبلمان که سفارش‌هایش در دایرکت اینستاگرام جمع می‌شد؛ مدل‌ها، رنگ‌ها و ابعاد هر محصول جداگانه برای مشتری توضیح داده می‌شد.</p>
-                <div class="tag-list"><span dir="ltr">WordPress</span><span dir="ltr">WooCommerce</span><span dir="ltr">Elementor</span><span dir="ltr">PHP</span></div>
-                <a class="button button-dark case-cta" href="https://venzofurniture.ir" target="_blank" rel="noreferrer">دیدن سایت زنده <i class="fa-solid fa-arrow-up-left-from-square" aria-hidden="true"></i></a>
+                <p>
+                  فروشگاه مبلمان که سفارش‌هایش در دایرکت اینستاگرام جمع می‌شد؛
+                  مدل‌ها، رنگ‌ها و ابعاد هر محصول جداگانه برای مشتری توضیح داده
+                  می‌شد.
+                </p>
+                <div class="tag-list">
+                  <span dir="ltr">WordPress</span
+                  ><span dir="ltr">WooCommerce</span
+                  ><span dir="ltr">Elementor</span><span dir="ltr">PHP</span>
+                </div>
+                <a
+                  class="button button-dark case-cta"
+                  href="https://venzofurniture.ir"
+                  target="_blank"
+                  rel="noreferrer"
+                  >دیدن سایت زنده
+                  <i
+                    class="fa-solid fa-arrow-up-left-from-square"
+                    aria-hidden="true"
+                  ></i
+                ></a>
               </div>
             </header>
             <ol class="case-steps">
-              <li class="case-step"><span class="case-label">مسئله</span><h4>سفارش‌ها در دایرکت بود</h4><p>مشتری مدل‌ها را در استوری می‌دید، اما برای قیمت و موجودی باید پیام می‌داد. هر گفت‌وگو از صفر شروع می‌شد و بخشی از سفارش‌ها در همین رفت‌وبرگشت گم می‌شد.</p></li>
-              <li class="case-step"><span class="case-label">راه‌حل</span><h4>کاتالوگ و صفحهٔ محصول</h4><p>محصول‌ها در دسته‌های روشن چیده شدند و هر کدام یک صفحهٔ اختصاصی گرفت: تصویر، مشخصات، ابعاد و راه تماس. صفحهٔ اول، تصویرِ بزرگ و مسیر کوتاه تا محصول دارد.</p></li>
-              <li class="case-step"><span class="case-label">نتیجه</span><h4>مشتری قبل از تماس اطلاعات را می‌بیند</h4><p>قیمت و مشخصات روی صفحهٔ محصول هست، پس گفت‌وگو از «چه مدلی دارید؟» به «این یکی را می‌خواهم» می‌رسد. سایت روی موبایل هم همین تجربه را می‌دهد.</p></li>
+              <li class="case-step">
+                <span class="case-label">مسئله</span>
+                <h4>سفارش‌ها در دایرکت بود</h4>
+                <p>
+                  مشتری مدل‌ها را در استوری می‌دید، اما برای قیمت و موجودی باید
+                  پیام می‌داد. هر گفت‌وگو از صفر شروع می‌شد و بخشی از سفارش‌ها
+                  در همین رفت‌وبرگشت گم می‌شد.
+                </p>
+              </li>
+              <li class="case-step">
+                <span class="case-label">راه‌حل</span>
+                <h4>کاتالوگ و صفحهٔ محصول</h4>
+                <p>
+                  محصول‌ها در دسته‌های روشن چیده شدند و هر کدام یک صفحهٔ اختصاصی
+                  گرفت: تصویر، مشخصات، ابعاد و راه تماس. صفحهٔ اول، تصویرِ بزرگ
+                  و مسیر کوتاه تا محصول دارد.
+                </p>
+              </li>
+              <li class="case-step">
+                <span class="case-label">نتیجه</span>
+                <h4>مشتری قبل از تماس اطلاعات را می‌بیند</h4>
+                <p>
+                  قیمت و مشخصات روی صفحهٔ محصول هست، پس گفت‌وگو از «چه مدلی
+                  دارید؟» به «این یکی را می‌خواهم» می‌رسد. سایت روی موبایل هم
+                  همین تجربه را می‌دهد.
+                </p>
+              </li>
             </ol>
           </article>
         </section>
@@ -515,50 +591,61 @@
           </div>
         </section>
 
-        <section class="view" id="about" aria-labelledby="about-title">
-          <div class="section-head">
-            <p class="eyebrow"><span class="eyebrow-num">۰۶</span>دربارهٔ من</p>
-            <h2 id="about-title">طراحی با نگاه مهندسی</h2>
-            <p class="section-lead">
-              سید علی خدامی، ساکن اصفهان؛ طراح و توسعه‌دهندهٔ وب با پیش‌زمینهٔ
-              مهندسی کنترل.
-            </p>
-          </div>
-          <div class="about-grid">
-            <figure class="about-portrait">
-              <img src="assets/images/profile-photo.JPG" alt="عکس سید علی خدامی" loading="lazy" width="680" height="680" />
-              <figcaption>سید علی خدامی <span aria-hidden="true">·</span> طراح و توسعه‌دهندهٔ وب</figcaption>
-            </figure>
-            <div class="about-copy">
-              <p class="lead">مراحل ساخت سایت شما</p>
-              <ul class="about-points">
+        <section
+          class="view view--about"
+          id="about"
+          aria-labelledby="about-title"
+        >
+          <p class="eyebrow"><span class="eyebrow-num">۰۶</span>دربارهٔ من</p>
+
+          <div class="about-spread">
+            <aside class="about-id">
+              <figure class="about-portrait">
+                <img
+                  src="assets/images/profile-photo.JPG"
+                  alt="عکس سید علی خدامی"
+                  loading="lazy"
+                  width="680"
+                  height="680"
+                />
+              </figure>
+              <h2 id="about-title">سید علی خدامی</h2>
+              <p class="about-role">طراح و توسعه‌دهندهٔ وب</p>
+              <p class="about-tagline">فروشگاه اینترنتی با وردپرس و ووکامرس</p>
+              <ul class="about-meta">
                 <li>
-                  ابتدا با بررسی مدل فروش بین دو گزینه کاتالوگ و فروشگاه پیشنهاد
-                  داده می‌شود.
+                  <span>محل</span>
+                  <b>اصفهان، ایران</b>
                 </li>
                 <li>
-                  برای سایت فروشگاهی از ورد پرس استفاده می‌کنیم و برای نیازهای
-                  خاص، توسعهٔ اختصاصی انجام می‌دهیم
-                </li>
-                <li>
-                  پس از تحویل، آموزش مدیریت و یک ماه پشتیبانی رایگان دارید.
+                  <span>همکاری</span>
+                  <b>دورکاری</b>
                 </li>
               </ul>
+              <a
+                class="about-link"
+                href="https://t.me/alikhodamii"
+                target="_blank"
+                rel="noreferrer"
+                >گفت‌وگو در تلگرام
+                <i class="fa-brands fa-telegram" aria-hidden="true"></i
+              ></a>
+            </aside>
+
+            <div class="about-body">
+              <p class="about-statement">مهندس نرم افزار و طراح سایت</p>
+              <p class="about-text"></p>
+              <dl class="about-rows">
+                <div class="about-row">
+                  <dt>تحصیلات</dt>
+                  <dd>کارشناسی مهندسی کنترل، دانشگاه صنعتی اصفهان</dd>
+                </div>
+                <div class="about-row">
+                  <dt>تمرکز کاری</dt>
+                  <dd>طراحی و توسعهٔ فروشگاه اینترنتی</dd>
+                </div>
+              </dl>
             </div>
-            <dl class="about-facts">
-              <div class="fact-item">
-                <dt class="fact-label">تمرکز کاری</dt>
-                <dd class="fact-value">طراحی و توسعهٔ فروشگاه اینترنتی</dd>
-              </div>
-              <div class="fact-item">
-                <dt class="fact-label">تحصیلات</dt>
-                <dd class="fact-value">مهندسی کنترل، دانشگاه صنعتی اصفهان</dd>
-              </div>
-              <div class="fact-item">
-                <dt class="fact-label">محل همکاری</dt>
-                <dd class="fact-value">اصفهان؛ دورکاری در سراسر ایران</dd>
-              </div>
-            </dl>
           </div>
         </section>
 
